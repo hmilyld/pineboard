@@ -7,12 +7,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@better-auth/drizzle-adapter": "1.7.25",
+    "@better-auth/drizzle-adapter": "1.7.29",
     "@pineboard/db": "workspace:*",
     "@pineboard/shared": "workspace:*",
-    "better-auth": "1.7.25",
+    "better-auth": "1.7.29",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.19"
+    "hono": "4.13.23"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261128.1",
