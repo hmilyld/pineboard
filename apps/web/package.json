@@ -24,13 +24,13 @@
     "workbox-window": "7.4.1"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.70.2",
+    "@cloudflare/vite-plugin": "1.72.4",
     "@tailwindcss/vite": "4.3.5",
-    "@vitejs/plugin-vue": "6.0.11",
+    "@vitejs/plugin-vue": "6.1.2",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
-    "vite": "8.4.0",
-    "vue-tsc": "3.3.14",
+    "vite": "8.4.6",
+    "vue-tsc": "3.4.5",
     "@types/markdown-it": "14.2.0",
     "vite-plugin-pwa": "2.0.0"
   }
